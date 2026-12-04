@@ -1,0 +1,25 @@
+﻿YEAR,EMIRATE_EN,EMIRATE_AR,GENDER_EN,GENDER_AR,CITIZENSHIP_EN,CITIZENSHIP_AR,# of Patients
+2025,Ajman,عجمان,Female,انثى,Non-Citizen,غير مواطن,289
+2025,Ajman,عجمان,Female,انثى,Citizen,مواطن,510
+2025,Ajman,عجمان,Male,ذكر,Non-Citizen,غير مواطن,167
+2025,Ajman,عجمان,Male,ذكر,Citizen,مواطن,298
+2025,Dubai,دبي,Female,انثى,Non-Citizen,غير مواطن,289
+2025,Dubai,دبي,Female,انثى,Citizen,مواطن,292
+2025,Dubai,دبي,Male,ذكر,Non-Citizen,غير مواطن,219
+2025,Dubai,دبي,Male,ذكر,Citizen,مواطن,304
+2025,Fujairah,الفجيرة,Female,انثى,Non-Citizen,غير مواطن,569
+2025,Fujairah,الفجيرة,Female,انثى,Citizen,مواطن,1775
+2025,Fujairah,الفجيرة,Male,ذكر,Non-Citizen,غير مواطن,375
+2025,Fujairah,الفجيرة,Male,ذكر,Citizen,مواطن,1060
+2025,Ras Al Khaimah,راس الخيمة,Female,انثى,Non-Citizen,غير مواطن,477
+2025,Ras Al Khaimah,راس الخيمة,Female,انثى,Citizen,مواطن,2771
+2025,Ras Al Khaimah,راس الخيمة,Male,ذكر,Non-Citizen,غير مواطن,305
+2025,Ras Al Khaimah,راس الخيمة,Male,ذكر,Citizen,مواطن,1730
+2025,Sharjah,الشارقة,Female,انثى,Non-Citizen,غير مواطن,1370
+2025,Sharjah,الشارقة,Female,انثى,Citizen,مواطن,3331
+2025,Sharjah,الشارقة,Male,ذكر,Non-Citizen,غير مواطن,1000
+2025,Sharjah,الشارقة,Male,ذكر,Citizen,مواطن,2452
+2025,Umm Al Quwain,أم القيوين,Female,انثى,Non-Citizen,غير مواطن,135
+2025,Umm Al Quwain,أم القيوين,Female,انثى,Citizen,مواطن,541
+2025,Umm Al Quwain,أم القيوين,Male,ذكر,Non-Citizen,غير مواطن,111
+2025,Umm Al Quwain,أم القيوين,Male,ذكر,Citizen,مواطن,343

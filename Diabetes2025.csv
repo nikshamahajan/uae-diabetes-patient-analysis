@@ -1,0 +1,25 @@
+﻿YEAR,EMIRATE_EN,EMIRATE_AR,GENDER_EN,GENDER_AR,CITIZENSHIP_EN,CITIZENSHIP_AR,# of Patients
+2024,Ajman,عجمان,Female,انثى,Non-Citizen,غير مواطن,273
+2024,Ajman,عجمان,Female,انثى,Citizen,مواطن,542
+2024,Ajman,عجمان,Male,ذكر,Non-Citizen,غير مواطن,178
+2024,Ajman,عجمان,Male,ذكر,Citizen,مواطن,316
+2024,Dubai,دبي,Female,انثى,Non-Citizen,غير مواطن,298
+2024,Dubai,دبي,Female,انثى,Citizen,مواطن,325
+2024,Dubai,دبي,Male,ذكر,Non-Citizen,غير مواطن,208
+2024,Dubai,دبي,Male,ذكر,Citizen,مواطن,321
+2024,Fujairah,الفجيرة,Female,انثى,Non-Citizen,غير مواطن,462
+2024,Fujairah,الفجيرة,Female,انثى,Citizen,مواطن,1857
+2024,Fujairah,الفجيرة,Male,ذكر,Non-Citizen,غير مواطن,290
+2024,Fujairah,الفجيرة,Male,ذكر,Citizen,مواطن,1171
+2024,Ras Al Khaimah,راس الخيمة,Female,انثى,Non-Citizen,غير مواطن,472
+2024,Ras Al Khaimah,راس الخيمة,Female,انثى,Citizen,مواطن,2766
+2024,Ras Al Khaimah,راس الخيمة,Male,ذكر,Non-Citizen,غير مواطن,293
+2024,Ras Al Khaimah,راس الخيمة,Male,ذكر,Citizen,مواطن,1698
+2024,Sharjah,الشارقة,Female,انثى,Non-Citizen,غير مواطن,1292
+2024,Sharjah,الشارقة,Female,انثى,Citizen,مواطن,3362
+2024,Sharjah,الشارقة,Male,ذكر,Non-Citizen,غير مواطن,888
+2024,Sharjah,الشارقة,Male,ذكر,Citizen,مواطن,2320
+2024,Umm Al Quwain,أم القيوين,Female,انثى,Non-Citizen,غير مواطن,129
+2024,Umm Al Quwain,أم القيوين,Female,انثى,Citizen,مواطن,538
+2024,Umm Al Quwain,أم القيوين,Male,ذكر,Non-Citizen,غير مواطن,109
+2024,Umm Al Quwain,أم القيوين,Male,ذكر,Citizen,مواطن,346

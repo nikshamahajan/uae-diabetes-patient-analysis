@@ -1,0 +1,25 @@
+﻿YEAR,EMIRATE_EN,EMIRATE_AR,GENDER_EN,GENDER_AR,CITIZENSHIP_EN,CITIZENSHIP_AR,# of Patients
+2022,Ajman,عجمان,Female,انثى,Non-Citizen,غير مواطن,136
+2022,Ajman,عجمان,Female,انثى,Citizen,مواطن,278
+2022,Ajman,عجمان,Male,ذكر,Non-Citizen,غير مواطن,76
+2022,Ajman,عجمان,Male,ذكر,Citizen,مواطن,159
+2022,Dubai,دبي,Female,انثى,Non-Citizen,غير مواطن,127
+2022,Dubai,دبي,Female,انثى,Citizen,مواطن,148
+2022,Dubai,دبي,Male,ذكر,Non-Citizen,غير مواطن,85
+2022,Dubai,دبي,Male,ذكر,Citizen,مواطن,107
+2022,Fujairah,الفجيرة,Female,انثى,Non-Citizen,غير مواطن,89
+2022,Fujairah,الفجيرة,Female,انثى,Citizen,مواطن,457
+2022,Fujairah,الفجيرة,Male,ذكر,Non-Citizen,غير مواطن,48
+2022,Fujairah,الفجيرة,Male,ذكر,Citizen,مواطن,260
+2022,Ras Al Khaimah,راس الخيمة,Female,انثى,Non-Citizen,غير مواطن,34
+2022,Ras Al Khaimah,راس الخيمة,Female,انثى,Citizen,مواطن,258
+2022,Ras Al Khaimah,راس الخيمة,Male,ذكر,Non-Citizen,غير مواطن,17
+2022,Ras Al Khaimah,راس الخيمة,Male,ذكر,Citizen,مواطن,158
+2022,Sharjah,الشارقة,Female,انثى,Non-Citizen,غير مواطن,151
+2022,Sharjah,الشارقة,Female,انثى,Citizen,مواطن,754
+2022,Sharjah,الشارقة,Male,ذكر,Non-Citizen,غير مواطن,91
+2022,Sharjah,الشارقة,Male,ذكر,Citizen,مواطن,447
+2022,Umm Al Quwain,أم القيوين,Female,انثى,Non-Citizen,غير مواطن,12
+2022,Umm Al Quwain,أم القيوين,Female,انثى,Citizen,مواطن,67
+2022,Umm Al Quwain,أم القيوين,Male,ذكر,Non-Citizen,غير مواطن,8
+2022,Umm Al Quwain,أم القيوين,Male,ذكر,Citizen,مواطن,38
